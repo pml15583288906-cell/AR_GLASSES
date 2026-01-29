@@ -1,0 +1,3237 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Home",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "img_Backgrounds",
+            "Y": 1,
+            "Width": 800,
+            "Height": 480,
+            "LockPosition": true,
+            "RelativeFilename": "Back_1_800x480.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_battery",
+            "X": 689,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "battery-line-1.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_logo",
+            "X": 11,
+            "Y": 3,
+            "Width": 180,
+            "Height": 60,
+            "LockPosition": true,
+            "RelativeFilename": "logo_new_180x60.png",
+            "Alpha": 235
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_battery_num",
+            "X": 731,
+            "Y": 14,
+            "Width": 40,
+            "Height": 19,
+            "LockPosition": true,
+            "TextId": "battery_num",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true,
+            "LineSpacing": 40
+          },
+          {
+            "Type": "Image",
+            "Name": "img_blt",
+            "X": 657,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "BLT-1.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_wifi",
+            "X": 625,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "wifi.png"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "img_bottom",
+            "Y": 449,
+            "Width": 800,
+            "Height": 32,
+            "LockPosition": true,
+            "Filename": "__generated\\alternate_theme_images_containers_large_wide_dark.png",
+            "Alpha": 182,
+            "ScalingAlgorithm": "Nearest-neighbor",
+            "Draggable": true
+          },
+          {
+            "Type": "Image",
+            "Name": "img_clock",
+            "X": 701,
+            "Y": 458,
+            "Width": 16,
+            "Height": 16,
+            "LockPosition": true,
+            "RelativeFilename": "clock-16.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_time",
+            "X": 722,
+            "Y": 455,
+            "Width": 62,
+            "Height": 20,
+            "LockPosition": true,
+            "TextId": "Time",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_YZ2V",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Button",
+            "Name": "btn_Tlogo_f",
+            "X": 319,
+            "Y": 376,
+            "Width": 150,
+            "Height": 30,
+            "LockPosition": true,
+            "Pressed": "titletxt_logo_2_150x30.png",
+            "Released": "titletxt_logo_1_150x30.png",
+            "Alpha": 182
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn_Install",
+            "X": 4,
+            "Y": 449,
+            "Width": 31,
+            "Height": 31,
+            "LockPosition": true,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 31,
+                "Height": 31,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Image",
+            "Name": "img_install",
+            "X": 11,
+            "Y": 457,
+            "Width": 16,
+            "Height": 16,
+            "LockPosition": true,
+            "RelativeFilename": "Install_16.png"
+          },
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "user_CC1",
+            "Width": 236,
+            "Height": 480,
+            "Visible": false,
+            "LockPosition": true,
+            "CustomContainerDefinitionName": "User_CC"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_tackback",
+            "X": 189,
+            "Y": 438,
+            "Width": 32,
+            "Height": 32,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "takeback_P_32.png",
+            "Released": "takeback_R_32.png",
+            "IconPressed": "takeback_P_32.png",
+            "IconReleased": "takeback_R_32.png",
+            "IconHeight": 32,
+            "IconWidth": 32
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "clicked_install_to_usercc",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_Install"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "user_CC1"
+            }
+          },
+          {
+            "InteractionName": "Switch_Menu",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_Tlogo_f"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionWipe",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Menu"
+            }
+          },
+          {
+            "InteractionName": "show_widget_tackback",
+            "Trigger": {
+              "Type": "TriggerInteractionCompleted",
+              "InteractionToTriggerOn": "clicked_install_to_usercc"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "btn_tackback"
+            }
+          },
+          {
+            "InteractionName": "hide_usercc",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_tackback"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "user_CC1"
+            }
+          },
+          {
+            "InteractionName": "hide_tackback",
+            "Trigger": {
+              "Type": "TriggerInteractionCompleted",
+              "InteractionToTriggerOn": "hide_usercc"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "btn_tackback"
+            }
+          }
+        ],
+        "CustomActions": [
+          {
+            "Name": "action1"
+          }
+        ]
+      },
+      {
+        "Name": "Menu",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "img_background",
+            "Width": 800,
+            "Height": 480,
+            "LockPosition": true,
+            "RelativeFilename": "Back_1_800x480.png",
+            "Alpha": 156
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "img_bottom",
+            "Y": 449,
+            "Width": 800,
+            "Height": 32,
+            "LockPosition": true,
+            "Filename": "__generated\\alternate_theme_images_containers_large_wide_dark.png",
+            "Alpha": 182,
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_battery",
+            "X": 689,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "battery-line-1.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_battery_num",
+            "X": 731,
+            "Y": 14,
+            "Width": 40,
+            "Height": 19,
+            "LockPosition": true,
+            "TextId": "battery_num",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true,
+            "LineSpacing": 40
+          },
+          {
+            "Type": "Image",
+            "Name": "img_blt",
+            "X": 657,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "BLT-1.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_wifi",
+            "X": 625,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "wifi.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_clock",
+            "X": 701,
+            "Y": 458,
+            "Width": 16,
+            "Height": 16,
+            "LockPosition": true,
+            "RelativeFilename": "clock-16.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_time",
+            "X": 722,
+            "Y": 455,
+            "Width": 62,
+            "Height": 20,
+            "LockPosition": true,
+            "TextId": "Time",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_BA8T",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn_Install",
+            "X": 4,
+            "Y": 449,
+            "Width": 31,
+            "Height": 31,
+            "LockPosition": true,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 31,
+                "Height": 31,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Image",
+            "Name": "img_install",
+            "X": 11,
+            "Y": 457,
+            "Width": 16,
+            "Height": 16,
+            "Visible": false,
+            "LockPosition": true,
+            "RelativeFilename": "Install_16.png"
+          },
+          {
+            "Type": "ScrollList",
+            "Name": "List_function",
+            "X": 11,
+            "Y": 38,
+            "Width": 763,
+            "Height": 480,
+            "LockPosition": true,
+            "Snapping": true,
+            "IsHorizontal": true,
+            "IsCircular": true,
+            "ItemTemplateName": "Function_R_CC_black_hor",
+            "NumberofItems": 5,
+            "Easing": "Back",
+            "EasingOption": "Out",
+            "SwipeAcceleration": 1.0,
+            "DragAcceleration": 1.0,
+            "OverShootPercentage": 75
+          },
+          {
+            "Type": "Box",
+            "Name": "box_title",
+            "X": 11,
+            "Y": 10,
+            "Width": 101,
+            "Height": 24,
+            "LockPosition": true,
+            "Color": {
+              "Red": 12,
+              "Green": 27,
+              "Blue": 55
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_box_title",
+            "X": 21,
+            "Y": 10,
+            "Width": 80,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "__SingleUse_XI9P",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "function_describe_CC_camera1",
+            "X": 135,
+            "Y": 39,
+            "Width": 640,
+            "Height": 400,
+            "Visible": false,
+            "CustomContainerDefinitionName": "Function_describe_CC_camera"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_retrun_home",
+            "X": 12,
+            "Y": 457,
+            "Width": 16,
+            "Height": 16,
+            "LockPosition": true,
+            "Pressed": "Return_home_P_16.png",
+            "Released": "Return_home_R_16.png",
+            "IconPressed": "Return_home_P_16.png",
+            "IconReleased": "Return_home_R_16.png",
+            "IconHeight": 16,
+            "IconWidth": 16
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "show_CC_camera_fei",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 48
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "function_describe_CC_camera1"
+            }
+          },
+          {
+            "InteractionName": "Insatll_to_User",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_Install"
+            },
+            "Action": {
+              "Type": "ActionNone"
+            }
+          },
+          {
+            "InteractionName": "return_home",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_retrun_home"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionWipe",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Home"
+            }
+          }
+        ],
+        "CustomActions": [
+          {
+            "Name": "action1"
+          }
+        ]
+      },
+      {
+        "Name": "Camera",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "img_backgrounds",
+            "Width": 800,
+            "Height": 480,
+            "LockPosition": true,
+            "RelativeFilename": "camera_800x480.png",
+            "Alpha": 180
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_camera",
+            "X": 696,
+            "Y": 382,
+            "Width": 64,
+            "Height": 64,
+            "LockPosition": true,
+            "Pressed": "P_64.png",
+            "Released": "R_64.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_video",
+            "X": 41,
+            "Y": 382,
+            "Width": 64,
+            "Height": 64,
+            "LockPosition": true,
+            "Pressed": "video_P_64.png",
+            "Released": "video_R_64.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_return",
+            "X": 9,
+            "Y": 7,
+            "Width": 48,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "Return_P_48.png",
+            "Released": "Retrun_R_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "img_down",
+            "Y": 448,
+            "Width": 800,
+            "Height": 32,
+            "LockPosition": true,
+            "Filename": "__generated\\alternate_theme_images_containers_large_wide_dark.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_battery",
+            "X": 689,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "battery-line-1.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_battery_num",
+            "X": 731,
+            "Y": 14,
+            "Width": 40,
+            "Height": 19,
+            "LockPosition": true,
+            "TextId": "battery_num",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true,
+            "LineSpacing": 40
+          },
+          {
+            "Type": "Image",
+            "Name": "img_blt",
+            "X": 657,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "BLT-1.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_wifi",
+            "X": 625,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "wifi.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_clock",
+            "X": 701,
+            "Y": 458,
+            "Width": 16,
+            "Height": 16,
+            "LockPosition": true,
+            "RelativeFilename": "clock-16.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_time",
+            "X": 722,
+            "Y": 455,
+            "Width": 62,
+            "Height": 20,
+            "LockPosition": true,
+            "TextId": "Time",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_KTKK",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "return_menu",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_return"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Menu"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Device_detection",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "img_background",
+            "Width": 800,
+            "Height": 480,
+            "LockPosition": true,
+            "RelativeFilename": "Device_800x480.png",
+            "Alpha": 180
+          },
+          {
+            "Type": "Image",
+            "Name": "img_battery",
+            "X": 689,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "battery-line-1.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_battery_num",
+            "X": 731,
+            "Y": 14,
+            "Width": 40,
+            "Height": 19,
+            "LockPosition": true,
+            "TextId": "battery_num",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true,
+            "LineSpacing": 40
+          },
+          {
+            "Type": "Image",
+            "Name": "img_blt",
+            "X": 657,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "BLT-1.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_wifi",
+            "X": 625,
+            "Y": 7,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "RelativeFilename": "wifi.png"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "img_down",
+            "Y": 448,
+            "Width": 800,
+            "Height": 32,
+            "LockPosition": true,
+            "Filename": "__generated\\alternate_theme_images_containers_large_wide_dark.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_clock",
+            "X": 701,
+            "Y": 458,
+            "Width": 16,
+            "Height": 16,
+            "LockPosition": true,
+            "RelativeFilename": "clock-16.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_time",
+            "X": 722,
+            "Y": 455,
+            "Width": 62,
+            "Height": 20,
+            "LockPosition": true,
+            "TextId": "Time",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_U6OM",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_return",
+            "X": 9,
+            "Y": 7,
+            "Width": 48,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "Return_P_48.png",
+            "Released": "Retrun_R_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_temperature",
+            "X": 80,
+            "Y": 80,
+            "Width": 128,
+            "Height": 128,
+            "Pressed": "temperature_P_128.png",
+            "Released": "temperature_128.png",
+            "IconPressed": "temperature_P_128.png",
+            "IconReleased": "temperature_128.png",
+            "IconHeight": 128,
+            "IconWidth": 128
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_temperature",
+            "X": 80,
+            "Y": 208,
+            "Width": 126,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "temperature",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_equipment_defects",
+            "X": 280,
+            "Y": 80,
+            "Width": 128,
+            "Height": 128,
+            "Pressed": "Equipment_defects_P_128.png",
+            "Released": "Equipment_defects_R_128.png",
+            "IconPressed": "Equipment_defects_P_128.png",
+            "IconReleased": "Equipment_defects_R_128.png",
+            "IconHeight": 128,
+            "IconWidth": 128
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_equipment_defects",
+            "X": 290,
+            "Y": 208,
+            "Width": 108,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "equipment_defects",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_equipment_wearing",
+            "X": 480,
+            "Y": 106,
+            "Width": 79,
+            "Height": 64,
+            "Pressed": "Equipment_wearing_P_64.png",
+            "Released": "Equipment_wearing_R_64.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_equipment_wearing",
+            "X": 465,
+            "Y": 208,
+            "Width": 108,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "equipment_wearing",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_behavior_detection",
+            "X": 620,
+            "Y": 80,
+            "Width": 128,
+            "Height": 128,
+            "Pressed": "behavior_detection_P_128.png",
+            "Released": "behavior_detection_R_128.png",
+            "IconPressed": "behavior_detection_P_128.png",
+            "IconReleased": "behavior_detection_R_128.png",
+            "IconHeight": 128,
+            "IconWidth": 128
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_behavior_detection",
+            "X": 630,
+            "Y": 208,
+            "Width": 108,
+            "Height": 23,
+            "TextId": "behavior_detection",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_Gas_detection",
+            "X": 96,
+            "Y": 272,
+            "Width": 96,
+            "Height": 96,
+            "Pressed": "Gas_detection_P_128_96x96.png",
+            "Released": "Gas_detection_R_128_96x96.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_Gas_detection",
+            "X": 90,
+            "Y": 378,
+            "Width": 108,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "Gas_detection",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_night_vision",
+            "X": 280,
+            "Y": 261,
+            "Width": 128,
+            "Height": 128,
+            "Pressed": "night_vision_P_128.png",
+            "Released": "night_vision_R_128.png",
+            "IconPressed": "night_vision_P_128.png",
+            "IconReleased": "night_vision_R_128.png",
+            "IconHeight": 128,
+            "IconWidth": 128
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_night_vision",
+            "X": 292,
+            "Y": 378,
+            "Width": 108,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "night_vision",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_ultraviolet_rays",
+            "X": 477,
+            "Y": 272,
+            "Width": 96,
+            "Height": 96,
+            "Pressed": "ultraviolet_rays_P_128_96x96.png",
+            "Released": "ultraviolet_rays_R_128_96x96.png",
+            "IconPressed": "ultraviolet_rays_P_128_96x96.png",
+            "IconReleased": "ultraviolet_rays_R_128_96x96.png",
+            "IconHeight": 96,
+            "IconWidth": 96
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_ultraviolet_rays",
+            "X": 462,
+            "Y": 378,
+            "Width": 126,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "ultraviolet_rays",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_reporting",
+            "X": 641,
+            "Y": 272,
+            "Width": 96,
+            "Height": 96,
+            "Pressed": "Reporting_P_128_96x96.png",
+            "Released": "Reporting_R_128_96x96.png",
+            "IconPressed": "Reporting_P_128_96x96.png",
+            "IconReleased": "Reporting_R_128_96x96.png",
+            "IconHeight": 96,
+            "IconWidth": 96
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_reporting",
+            "X": 635,
+            "Y": 378,
+            "Width": 108,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "reporting",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "AutoSize": true
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "switch_to_Menu",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_return"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Menu"
+            }
+          },
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_temperature"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "hongwai"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_equipment_defects"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "quexian"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_equipment_wearing"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "shebei"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "AI_dialogue",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "img_AIdg",
+            "Width": 800,
+            "Height": 480,
+            "LockPosition": true,
+            "RelativeFilename": "background_1_800x480.png"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_recording",
+            "X": 9,
+            "Y": 420,
+            "Width": 48,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "recording_P_48.png",
+            "Released": "recording_R_48.png",
+            "IconPressed": "recording_P_48.png",
+            "IconReleased": "recording_R_48.png",
+            "IconHeight": 48,
+            "IconWidth": 48
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_return",
+            "X": 9,
+            "Y": 7,
+            "Width": 48,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "Return_P_48.png",
+            "Released": "Retrun_R_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "switch_to_Menu",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_return"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Menu"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Cueword",
+        "Components": [
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "cueword_SC1",
+            "Width": 800,
+            "Height": 480,
+            "CustomContainerDefinitionName": "Cueword_SC"
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "shebei",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "Width": 800,
+            "Height": 480,
+            "RelativeFilename": "sb_800x480.png"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_return",
+            "X": 9,
+            "Y": 7,
+            "Width": 48,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "Return_P_48.png",
+            "Released": "Retrun_R_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_return"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Device_detection"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "hongwai",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "Width": 800,
+            "Height": 480,
+            "RelativeFilename": "hw_800x480.png"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_return",
+            "X": 9,
+            "Y": 7,
+            "Width": 48,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "Return_P_48.png",
+            "Released": "Retrun_R_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_return"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Device_detection"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "quexian",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "Width": 800,
+            "Height": 480,
+            "RelativeFilename": "qx_800x480.png"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_return",
+            "X": 9,
+            "Y": 7,
+            "Width": 48,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "Return_P_48.png",
+            "Released": "Retrun_R_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_return"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Device_detection"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [
+      {
+        "Name": "User_CC",
+        "Width": 236,
+        "Height": 480,
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "img_background",
+            "Width": 236,
+            "Height": 480,
+            "LockPosition": true,
+            "Filename": "__generated\\alternate_theme_images_containers_large_narrow_dark.png",
+            "Alpha": 182,
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "Image",
+            "Name": "img_user",
+            "X": 80,
+            "Y": 40,
+            "Width": 64,
+            "Height": 64,
+            "LockPosition": true,
+            "RelativeFilename": "user_64.png"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_shutdown",
+            "X": 11,
+            "Y": 438,
+            "Width": 32,
+            "Height": 32,
+            "LockPosition": true,
+            "Pressed": "Shutdown_P_32.png",
+            "Released": "Shutdown_R_32.png",
+            "IconPressed": "Shutdown_P_32.png",
+            "IconReleased": "Shutdown_R_32.png",
+            "IconHeight": 32,
+            "IconWidth": 32
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_tackback",
+            "X": 189,
+            "Y": 438,
+            "Width": 32,
+            "Height": 32,
+            "Visible": false,
+            "LockPosition": true,
+            "Pressed": "takeback_P_32.png",
+            "Released": "takeback_R_32.png",
+            "IconPressed": "takeback_P_32.png",
+            "IconReleased": "takeback_R_32.png",
+            "IconHeight": 32,
+            "IconWidth": 32
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "tackback_to_screen",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_tackback"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "btn_tackback"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Function_R_CC_black_hor",
+        "Width": 800,
+        "Height": 480,
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "img_backgrounds_cc",
+            "X": -6,
+            "Y": 34,
+            "Width": 800,
+            "Height": 450,
+            "Visible": false,
+            "Filename": "__generated\\alternate_theme_images_containers_medium_narrow_dark.png",
+            "Alpha": 101,
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_camera",
+            "X": 50,
+            "Y": 282,
+            "Width": 80,
+            "Height": 23,
+            "TextId": "camera",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_device",
+            "X": 208,
+            "Y": 282,
+            "Width": 80,
+            "Height": 23,
+            "TextId": "device",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_AI",
+            "X": 357,
+            "Y": 282,
+            "Width": 60,
+            "Height": 23,
+            "TextId": "Aidg",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "test_function_music",
+            "X": 493,
+            "Y": 282,
+            "Width": 80,
+            "Height": 23,
+            "TextId": "music",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_cueword",
+            "X": 657,
+            "Y": 282,
+            "Width": 60,
+            "Height": 23,
+            "TextId": "cueword",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_camera",
+            "X": 66,
+            "Y": 211,
+            "Width": 48,
+            "Height": 48,
+            "Pressed": "camera_48.png",
+            "Released": "camera_48.png",
+            "IconPressed": "camera_48.png",
+            "IconReleased": "camera_b_48.png",
+            "IconX": 110,
+            "IconY": 10,
+            "IconHeight": 48,
+            "IconWidth": 48
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_device",
+            "X": 224,
+            "Y": 211,
+            "Width": 48,
+            "Height": 48,
+            "Pressed": "device_48.png",
+            "Released": "device_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_AI",
+            "X": 363,
+            "Y": 211,
+            "Width": 48,
+            "Height": 48,
+            "Pressed": "AI_48.png",
+            "Released": "AI_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_music",
+            "X": 509,
+            "Y": 211,
+            "Width": 48,
+            "Height": 48,
+            "Pressed": "music_48.png",
+            "Released": "music_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_cueword",
+            "X": 662,
+            "Y": 211,
+            "Width": 50,
+            "Height": 48,
+            "Pressed": "cueword_48.png",
+            "Released": "cueword_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "switch_to_Camera",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_camera"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Camera"
+            }
+          },
+          {
+            "InteractionName": "switch_to_Device_detection",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_device"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Device_detection"
+            }
+          },
+          {
+            "InteractionName": "switch_to_AIdg",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_AI"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "AI_dialogue"
+            }
+          },
+          {
+            "InteractionName": "switch_to_Cueword",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_cueword"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Cueword"
+            }
+          },
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerNone"
+            },
+            "Action": {
+              "Type": "ActionNone"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Function_R_CC_black_new",
+        "Width": 763,
+        "Height": 503,
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "img_backgrounds_cc",
+            "X": 1,
+            "Width": 100,
+            "Height": 528,
+            "LockPosition": true,
+            "Filename": "__generated\\alternate_theme_images_containers_medium_narrow_dark.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_2",
+            "X": 15,
+            "Y": 411,
+            "Width": 70,
+            "Height": 51,
+            "LockPosition": true,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderSize": 3
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_3",
+            "X": 15,
+            "Y": 311,
+            "Width": 70,
+            "Height": 51,
+            "LockPosition": true,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderSize": 3
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "box3_bwb_AIdg",
+            "X": 15,
+            "Y": 211,
+            "Width": 70,
+            "Height": 51,
+            "LockPosition": true,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderSize": 3
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "box1_bwb_camera",
+            "X": 15,
+            "Y": 11,
+            "Width": 70,
+            "Height": 51,
+            "LockPosition": true,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderSize": 3,
+            "Fadeable": true
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "box2_bwb_device",
+            "X": 15,
+            "Y": 111,
+            "Width": 70,
+            "Height": 51,
+            "LockPosition": true,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderSize": 3
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_camera",
+            "X": 11,
+            "Y": 71,
+            "Width": 80,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "camera",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_device",
+            "X": 11,
+            "Y": 171,
+            "Width": 80,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "device",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_AI",
+            "X": 20,
+            "Y": 271,
+            "Width": 60,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "Aidg",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "test_function_music",
+            "X": 11,
+            "Y": 371,
+            "Width": 80,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "music",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_cueword",
+            "X": 21,
+            "Y": 471,
+            "Width": 60,
+            "Height": 23,
+            "LockPosition": true,
+            "TextId": "cueword",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_camera",
+            "X": 26,
+            "Y": 12,
+            "Width": 48,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "camera_48.png",
+            "Released": "camera_b_48.png",
+            "IconPressed": "camera_48.png",
+            "IconReleased": "camera_b_48.png",
+            "IconX": 110,
+            "IconY": 10,
+            "IconHeight": 48,
+            "IconWidth": 48
+          },
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "function_describe_CC_camera1",
+            "X": 111,
+            "Y": 4,
+            "Width": 640,
+            "Height": 400,
+            "Visible": false,
+            "CustomContainerDefinitionName": "Function_describe_CC_camera"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_device",
+            "X": 27,
+            "Y": 113,
+            "Width": 48,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "device_48.png",
+            "Released": "device_b_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_AI",
+            "X": 26,
+            "Y": 213,
+            "Width": 48,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "AI_48.png",
+            "Released": "AI_b_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_music",
+            "X": 28,
+            "Y": 312,
+            "Width": 48,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "music_48.png",
+            "Released": "music_b_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "btn_cueword",
+            "X": 26,
+            "Y": 414,
+            "Width": 50,
+            "Height": 48,
+            "LockPosition": true,
+            "Pressed": "cueword_48.png",
+            "Released": "cueword_b_48.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconX": 97,
+            "IconHeight": 50,
+            "IconWidth": 50
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "switch_to_Camera",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_camera"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Camera"
+            }
+          },
+          {
+            "InteractionName": "switch_to_Device_detection",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_device"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Device_detection"
+            }
+          },
+          {
+            "InteractionName": "switch_to_AIdg",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_AI"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "AI_dialogue"
+            }
+          },
+          {
+            "InteractionName": "switch_to_Cueword",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_cueword"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Cueword"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Function_describe_CC_camera",
+        "X": 100,
+        "Y": 50,
+        "Width": 640,
+        "Height": 400,
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "img_backgrounds",
+            "Width": 800,
+            "Height": 480,
+            "RelativeFilename": "pic_1.png"
+          },
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "X": 93,
+            "Y": 14,
+            "Width": 537,
+            "Height": 49,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Alpha": 89
+          },
+          {
+            "Type": "Box",
+            "Name": "box2",
+            "X": 93,
+            "Y": 91,
+            "Width": 537,
+            "Height": 222,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Alpha": 89
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 101,
+            "Y": 27,
+            "Width": 180,
+            "Height": 23,
+            "TextId": "camera_text_titel",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2",
+            "X": 101,
+            "Y": 97,
+            "Width": 500,
+            "Height": 207,
+            "TextId": "camera_text_content",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "Function_R_CC_black",
+        "X": 11,
+        "Width": 101,
+        "Height": 503,
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "img_backgrounds_cc",
+            "X": 1,
+            "Width": 100,
+            "Height": 528,
+            "Filename": "__generated\\alternate_theme_images_containers_medium_narrow_dark.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_2",
+            "X": 15,
+            "Y": 411,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderSize": 3
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_3",
+            "X": 15,
+            "Y": 311,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderSize": 3
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "box3_bwb_AIdg",
+            "X": 15,
+            "Y": 211,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderSize": 3
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "box1_bwb_camera",
+            "X": 15,
+            "Y": 11,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderSize": 3
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "box2_bwb_device",
+            "X": 15,
+            "Y": 111,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderSize": 3
+          },
+          {
+            "Type": "Image",
+            "Name": "img_camera",
+            "X": 26,
+            "Y": 12,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "camera_b_48.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_camera",
+            "X": 11,
+            "Y": 71,
+            "Width": 80,
+            "Height": 23,
+            "TextId": "camera",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "img_device",
+            "X": 26,
+            "Y": 111,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "device_b_48.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_device",
+            "X": 11,
+            "Y": 171,
+            "Width": 80,
+            "Height": 23,
+            "TextId": "device",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "img_AI",
+            "X": 26,
+            "Y": 212,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "AI_b_48.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_AI",
+            "X": 20,
+            "Y": 271,
+            "Width": 60,
+            "Height": 23,
+            "TextId": "Aidg",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "img_music",
+            "X": 26,
+            "Y": 312,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "music_b_48.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "test_function_music",
+            "X": 11,
+            "Y": 371,
+            "Width": 80,
+            "Height": 23,
+            "TextId": "music",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "img_cueword",
+            "X": 25,
+            "Y": 414,
+            "Width": 50,
+            "Height": 48,
+            "RelativeFilename": "cueword_b_48.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_cueword",
+            "X": 21,
+            "Y": 471,
+            "Width": 60,
+            "Height": 23,
+            "TextId": "cueword",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn5_cueword",
+            "X": 15,
+            "Y": 414,
+            "Width": 70,
+            "Height": 80,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 80,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn1_camera",
+            "X": 11,
+            "Y": 10,
+            "Width": 80,
+            "Height": 84,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 80,
+                "Height": 84,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn2_device",
+            "X": 11,
+            "Y": 111,
+            "Width": 80,
+            "Height": 83,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 80,
+                "Height": 83,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn4_music",
+            "X": 11,
+            "Y": 312,
+            "Width": 80,
+            "Height": 82,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 80,
+                "Height": 82,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn3_AI",
+            "X": 15,
+            "Y": 214,
+            "Width": 70,
+            "Height": 80,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 80,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn1_camera"
+            },
+            "Action": {
+              "Type": "ActionNone"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Function_R_CC_white",
+        "X": 11,
+        "Width": 100,
+        "Height": 528,
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "img_backgrounds_cc",
+            "Width": 100,
+            "Height": 528,
+            "Filename": "__generated\\alternate_theme_images_containers_medium_narrow_dark.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_2",
+            "X": 15,
+            "Y": 425,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 2
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_3",
+            "X": 15,
+            "Y": 325,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 2
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "box3_bwb_AIdg",
+            "X": 15,
+            "Y": 225,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 2
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "box1_bwb_camera",
+            "X": 15,
+            "Y": 25,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 2
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "box2_bwb_device",
+            "X": 15,
+            "Y": 125,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "BorderSize": 2
+          },
+          {
+            "Type": "Image",
+            "Name": "img_camera",
+            "X": 26,
+            "Y": 26,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "camera_48.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_camera",
+            "X": 11,
+            "Y": 85,
+            "Width": 80,
+            "Height": 23,
+            "TextId": "camera",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "img_device",
+            "X": 26,
+            "Y": 125,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "device_48.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_device",
+            "X": 11,
+            "Y": 185,
+            "Width": 80,
+            "Height": 23,
+            "TextId": "device",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "img_AI",
+            "X": 26,
+            "Y": 225,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "AI_48.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "text_function_AI",
+            "X": 20,
+            "Y": 285,
+            "Width": 60,
+            "Height": 23,
+            "TextId": "Aidg",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "img_music",
+            "X": 26,
+            "Y": 326,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "music_48.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "test_function_music",
+            "X": 11,
+            "Y": 385,
+            "Width": 80,
+            "Height": 23,
+            "TextId": "music",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": 25,
+            "Y": 428,
+            "Width": 50,
+            "Height": 48,
+            "RelativeFilename": "cueword_48.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 21,
+            "Y": 485,
+            "Width": 60,
+            "Height": 23,
+            "TextId": "cueword",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "Function_R_CC",
+        "X": 11,
+        "Y": 65,
+        "Width": 100,
+        "Height": 372,
+        "Components": [
+          {
+            "Type": "ScalableImage",
+            "Name": "img_backgrounds_cc",
+            "Y": -37,
+            "Width": 100,
+            "Height": 409,
+            "Filename": "__generated\\alternate_theme_images_containers_medium_narrow_dark.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "X": 13,
+            "Y": 20,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "Alpha": 225
+          },
+          {
+            "Type": "Box",
+            "Name": "box1_1",
+            "X": 13,
+            "Y": 90,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "Alpha": 225
+          },
+          {
+            "Type": "Box",
+            "Name": "box1_2",
+            "X": 13,
+            "Y": 300,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "Alpha": 225
+          },
+          {
+            "Type": "Box",
+            "Name": "box1_3",
+            "X": 13,
+            "Y": 230,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "Alpha": 225
+          },
+          {
+            "Type": "Box",
+            "Name": "box1_4",
+            "X": 13,
+            "Y": 160,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "Alpha": 225
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_1",
+            "X": 13,
+            "Y": 21,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderColor": {
+              "Red": 34,
+              "Green": 245,
+              "Blue": 203
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_2",
+            "X": 13,
+            "Y": 300,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderColor": {
+              "Red": 34,
+              "Green": 245,
+              "Blue": 203
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_3",
+            "X": 13,
+            "Y": 230,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderColor": {
+              "Red": 34,
+              "Green": 245,
+              "Blue": 203
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_3_1",
+            "X": 13,
+            "Y": 161,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderColor": {
+              "Red": 34,
+              "Green": 245,
+              "Blue": 203
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1",
+            "X": 13,
+            "Y": 90,
+            "Width": 70,
+            "Height": 51,
+            "Color": {
+              "Red": 33,
+              "Green": 234,
+              "Blue": 246
+            },
+            "BorderColor": {
+              "Red": 34,
+              "Green": 245,
+              "Blue": 203
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "Image",
+            "Name": "img_camera",
+            "X": 24,
+            "Y": 21,
+            "Width": 48,
+            "Height": 48,
+            "RelativeFilename": "camera_48.png"
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "Cueword_SC",
+        "Width": 800,
+        "Height": 480,
+        "Components": [
+          {
+            "Type": "SwipeContainer",
+            "Name": "swipeContainer_cueword",
+            "Width": 800,
+            "Height": 480,
+            "SwipeCutoff": 50,
+            "ShowPageIndicator": true,
+            "PageIndicatorX": 355,
+            "PageIndicatorY": 440,
+            "CenteredX": true,
+            "IndicatorImageNormal": "__generated\\alternate_theme_images_widgets_swipecontainer_large_off_normal.png",
+            "IndicatorImageHighlight": "__generated\\alternate_theme_images_widgets_swipecontainer_large_on_active.png",
+            "EndSwipeElasticWidth": 50,
+            "SelectedPage": "Home_sc",
+            "Preset": "alternate_theme\\presets\\swipecontainer\\large_active.json",
+            "Components": [
+              {
+                "Type": "Container",
+                "Name": "Home_sc",
+                "Width": 800,
+                "Height": 480,
+                "Components": [
+                  {
+                    "Type": "Image",
+                    "Name": "backgrounds1",
+                    "Width": 800,
+                    "Height": 480,
+                    "LockPosition": true,
+                    "RelativeFilename": "pic_1.png"
+                  },
+                  {
+                    "Type": "ButtonWithIcon",
+                    "Name": "btn_return1",
+                    "X": 9,
+                    "Y": 7,
+                    "Width": 48,
+                    "Height": 48,
+                    "LockPosition": true,
+                    "Pressed": "Return_P_48.png",
+                    "Released": "Retrun_R_48.png",
+                    "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+                    "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+                    "IconX": 97,
+                    "IconHeight": 50,
+                    "IconWidth": 50
+                  },
+                  {
+                    "Type": "TextArea",
+                    "Name": "text_title1",
+                    "X": 707,
+                    "Y": 21,
+                    "Width": 55,
+                    "Height": 20,
+                    "LockPosition": true,
+                    "TextId": "y_Home",
+                    "TextRotation": "0",
+                    "Color": {
+                      "Red": 33,
+                      "Green": 234,
+                      "Blue": 246
+                    },
+                    "AutoSize": true
+                  },
+                  {
+                    "Type": "ButtonWithIcon",
+                    "Name": "btn_right1",
+                    "X": 738,
+                    "Y": 205,
+                    "Width": 48,
+                    "Height": 48,
+                    "LockPosition": true,
+                    "Pressed": "right_roll_P_48.png",
+                    "Released": "right_roll_R_48.png",
+                    "IconPressed": "right_roll_P_48.png",
+                    "IconReleased": "right_roll_R_48.png",
+                    "IconHeight": 48,
+                    "IconWidth": 48
+                  }
+                ]
+              },
+              {
+                "Type": "Container",
+                "Name": "Menu_sc",
+                "Width": 800,
+                "Height": 480,
+                "Components": [
+                  {
+                    "Type": "Image",
+                    "Name": "backgrounds2",
+                    "Width": 800,
+                    "Height": 480,
+                    "LockPosition": true,
+                    "RelativeFilename": "pic_1.png"
+                  },
+                  {
+                    "Type": "ButtonWithIcon",
+                    "Name": "btn_return2",
+                    "X": 9,
+                    "Y": 7,
+                    "Width": 48,
+                    "Height": 48,
+                    "LockPosition": true,
+                    "Pressed": "Return_P_48.png",
+                    "Released": "Retrun_R_48.png",
+                    "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+                    "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+                    "IconX": 97,
+                    "IconHeight": 50,
+                    "IconWidth": 50
+                  },
+                  {
+                    "Type": "ButtonWithIcon",
+                    "Name": "btn_left2",
+                    "X": 9,
+                    "Y": 206,
+                    "Width": 48,
+                    "Height": 48,
+                    "LockPosition": true,
+                    "Pressed": "left_roll_P_48.png",
+                    "Released": "roll_R_48.png",
+                    "IconPressed": "left_roll_P_48.png",
+                    "IconReleased": "roll_R_48.png",
+                    "IconHeight": 48,
+                    "IconWidth": 48
+                  },
+                  {
+                    "Type": "ButtonWithIcon",
+                    "Name": "btn_right2",
+                    "X": 738,
+                    "Y": 205,
+                    "Width": 48,
+                    "Height": 48,
+                    "LockPosition": true,
+                    "Pressed": "right_roll_P_48.png",
+                    "Released": "right_roll_R_48.png",
+                    "IconPressed": "right_roll_P_48.png",
+                    "IconReleased": "right_roll_R_48.png",
+                    "IconHeight": 48,
+                    "IconWidth": 48
+                  },
+                  {
+                    "Type": "TextArea",
+                    "Name": "text_title2",
+                    "X": 707,
+                    "Y": 21,
+                    "Width": 52,
+                    "Height": 20,
+                    "LockPosition": true,
+                    "TextId": "y_Menu",
+                    "TextRotation": "0",
+                    "Color": {
+                      "Red": 33,
+                      "Green": 234,
+                      "Blue": 246
+                    },
+                    "AutoSize": true
+                  }
+                ]
+              },
+              {
+                "Type": "Container",
+                "Name": "Camera_sc",
+                "Width": 800,
+                "Height": 480,
+                "Components": [
+                  {
+                    "Type": "Image",
+                    "Name": "backgrounds3",
+                    "Width": 800,
+                    "Height": 480,
+                    "LockPosition": true,
+                    "RelativeFilename": "pic_1.png"
+                  },
+                  {
+                    "Type": "ButtonWithIcon",
+                    "Name": "btn_return3",
+                    "X": 9,
+                    "Y": 7,
+                    "Width": 48,
+                    "Height": 48,
+                    "LockPosition": true,
+                    "Pressed": "Return_P_48.png",
+                    "Released": "Retrun_R_48.png",
+                    "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+                    "IconReleased": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+                    "IconX": 97,
+                    "IconHeight": 50,
+                    "IconWidth": 50
+                  },
+                  {
+                    "Type": "TextArea",
+                    "Name": "text_title3",
+                    "X": 707,
+                    "Y": 21,
+                    "Width": 73,
+                    "Height": 20,
+                    "LockPosition": true,
+                    "TextId": "y_Camera",
+                    "TextRotation": "0",
+                    "Color": {
+                      "Red": 33,
+                      "Green": 234,
+                      "Blue": 246
+                    },
+                    "AutoSize": true
+                  },
+                  {
+                    "Type": "ButtonWithIcon",
+                    "Name": "btn_left3",
+                    "X": 9,
+                    "Y": 206,
+                    "Width": 48,
+                    "Height": 48,
+                    "LockPosition": true,
+                    "Pressed": "left_roll_P_48.png",
+                    "Released": "roll_R_48.png",
+                    "IconPressed": "left_roll_P_48.png",
+                    "IconReleased": "roll_R_48.png",
+                    "IconHeight": 48,
+                    "IconWidth": 48
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "switch_to_Menu1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_return1"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Menu"
+            }
+          },
+          {
+            "InteractionName": "switch_to_Menu2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_return2"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Menu"
+            }
+          },
+          {
+            "InteractionName": "switch_to_Menu3",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_return3"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Menu"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "CustomContainer1",
+        "Width": 800,
+        "Height": 480,
+        "Components": [
+          {
+            "Type": "ScrollList",
+            "Name": "scrollList1",
+            "X": 54,
+            "Y": -23,
+            "Width": 666,
+            "Height": 480,
+            "PaddingBefore": 10,
+            "PaddingAfter": 10,
+            "Snapping": true,
+            "IsHorizontal": true,
+            "ItemTemplateName": "Function_R_CC_black_hor",
+            "NumberofItems": 10,
+            "ItemMargin": 30,
+            "Easing": "Back",
+            "EasingOption": "Out",
+            "SwipeAcceleration": 1.0,
+            "DragAcceleration": 1.0,
+            "OverShootPercentage": 75
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerNone"
+            },
+            "Action": {
+              "Type": "ActionNone"
+            }
+          }
+        ]
+      }
+    ],
+    "Name": "AR_Glasses",
+    "Resolution": {
+      "Width": 800,
+      "Height": 480
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "Home",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCDGPU2D"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 800,
+        "Height": 480
+      }
+    ],
+    "PhysicalButtons": [],
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "GenerateAssetsCommandOverride": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32N6",
+    "SubFamily": "STM32N6x7",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m55",
+    "ProjectFile": "../../STM32N6570-DK.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [
+      "GPU2D"
+    ],
+    "AdditionalFeatures": [
+      "GPU2DVector",
+      "VectorFonts",
+      "Video"
+    ]
+  },
+  "Version": "4.25.0",
+  "CreatedBy": "4.25.0"
+}

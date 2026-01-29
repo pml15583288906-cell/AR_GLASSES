@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.25.0">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Cueword">
+      <Text Id="y_Camera" Alignment="Left" TypographyId="Cueword">
+        <Translation Language="GB">Camera</Translation>
+      </Text>
+      <Text Id="y_Menu" Alignment="Left" TypographyId="Cueword">
+        <Translation Language="GB">Menu</Translation>
+      </Text>
+      <Text Id="y_Home" Alignment="Left" TypographyId="Cueword">
+        <Translation Language="GB">Home</Translation>
+      </Text>
+    </TextGroup>
+    <TextGroup Id="Device_detection">
+      <Text Id="reporting" Alignment="Left" TypographyId="Device_detection">
+        <Translation Language="GB">生成报告模块</Translation>
+      </Text>
+      <Text Id="ultraviolet_rays" Alignment="Center" TypographyId="Device_detection">
+        <Translation Language="GB">紫外线污染检查</Translation>
+      </Text>
+      <Text Id="night_vision" Alignment="Left" TypographyId="Device_detection">
+        <Translation Language="GB">微光夜视模块</Translation>
+      </Text>
+      <Text Id="Gas_detection" Alignment="Left" TypographyId="Device_detection">
+        <Translation Language="GB">气体检测模块</Translation>
+      </Text>
+      <Text Id="behavior_detection" Alignment="Left" TypographyId="Device_detection">
+        <Translation Language="GB">人员行为分析</Translation>
+      </Text>
+      <Text Id="equipment_wearing" Alignment="Center" TypographyId="Device_detection">
+        <Translation Language="GB">装备佩戴分析</Translation>
+      </Text>
+      <Text Id="equipment_defects" Alignment="Left" TypographyId="Device_detection">
+        <Translation Language="GB">设备缺陷识别</Translation>
+      </Text>
+      <Text Id="temperature" Alignment="Center" TypographyId="Device_detection">
+        <Translation Language="GB">设备热成像感知</Translation>
+      </Text>
+    </TextGroup>
+    <TextGroup Id="Function_CC">
+      <Text Id="camera_text_content" Alignment="Left" TypographyId="Functions">
+        <Translation Language="GB" Alignment="Left">保持镜头稳健：&#10;肘部贴近身体以增加稳定性；若光线较暗或使用长焦镜头&#10;避免因手抖导致画面模糊。&#10;确保光线充足：&#10;自然光是最佳光源。&#10;尽量在白天利用柔和的自然光&#10;对焦清晰：&#10;拍摄前半按快门让相机自动对焦，或手动选择对焦点。&#10;</Translation>
+      </Text>
+      <Text Id="camera_text_titel" Alignment="Left" TypographyId="Functions">
+        <Translation Language="GB">实用相机使用技巧：</Translation>
+      </Text>
+      <Text Id="cueword" Alignment="Left" TypographyId="Functions">
+        <Translation Language="GB">提示词</Translation>
+      </Text>
+      <Text Id="music" Alignment="Left" TypographyId="Functions">
+        <Translation Language="GB">倾听音乐</Translation>
+      </Text>
+      <Text Id="Aidg" Alignment="Center" TypographyId="Functions">
+        <Translation Language="GB">AI对话</Translation>
+      </Text>
+      <Text Id="device" Alignment="Left" TypographyId="Functions">
+        <Translation Language="GB">设备检测</Translation>
+      </Text>
+      <Text Id="camera" Alignment="Center" TypographyId="Functions">
+        <Translation Language="GB">拍照录制</Translation>
+      </Text>
+    </TextGroup>
+    <TextGroup Id="Home">
+      <Text Id="Title_logo" Alignment="Left" TypographyId="logo_text">
+        <Translation Language="GB"></Translation>
+      </Text>
+      <Text Id="Time" Alignment="Left" TypographyId="time">
+        <Translation Language="GB">&lt;d&gt;</Translation>
+      </Text>
+      <Text Id="battery_num" Alignment="Left" TypographyId="battery">
+        <Translation Language="GB">100%</Translation>
+      </Text>
+    </TextGroup>
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_U6OM" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">18:00:00</Translation>
+      </Text>
+      <Text Id="__SingleUse_KTKK" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">18:00:00</Translation>
+      </Text>
+      <Text Id="__SingleUse_BA8T" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">18:00:00</Translation>
+      </Text>
+      <Text Id="__SingleUse_YZ2V" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">18:00:00</Translation>
+      </Text>
+      <Text Id="__SingleUse_XI9P" Alignment="Left" TypographyId="Functions">
+        <Translation Language="GB">核心功能</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="segoepr.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Large" Font="verdana.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Small" Font="verdana.ttf" Size="10" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="battery" Font="segoeuib.ttf" Size="15" Bpp="8" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;" WildcardCharacterRanges="a-z,A-Z,0-9" />
+    <Typography Id="time" Font="segoeuib.ttf" Size="16" Bpp="8" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;" WildcardCharacterRanges="a-z,A-Z,0-9" />
+    <Typography Id="logo_text" Font="simhei.ttf" Size="100" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;" WildcardCharacterRanges="a-z,A-Z,0-9" />
+    <Typography Id="Functions" Font="simfang.ttf" Size="20" Bpp="8" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;" WildcardCharacterRanges="a-z,A-Z,0-9" />
+    <Typography Id="Functions_15size" Font="simfang.ttf" Size="10" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Device_detection" Font="Dengb.ttf" Size="18" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;" WildcardCharacterRanges="a-z,A-Z,0-9" />
+    <Typography Id="Cueword" Font="arialbi.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+  </Typographies>
+</TextDatabase>
